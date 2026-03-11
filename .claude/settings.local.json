@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gradle wrapper:*)",
+      "Bash(curl:*)",
+      "Bash(gradlew.bat build:*)",
+      "Bash(cmd //c gradlew.bat build --no-daemon)",
+      "Bash(cmd //c \".\\\\gradlew.bat build --no-daemon\")",
+      "Bash(./gradlew.bat build:*)",
+      "Bash(ls:*)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebSearch"
+    ]
+  }
+}
